@@ -1,0 +1,6 @@
+{
+  "name": "example-search-page-2",
+  "endpoint": { "method": "GET", "host": "api.example.com", "path": "/search" },
+  "filter": "~u page=2",
+  "response": { "kind": "respond", "status": 200, "headers": { "Content-Type": "application/json" }, "body": { "json": { "items": [] } } }
+}

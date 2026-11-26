@@ -1,0 +1,8 @@
+{
+  "name": "example-home-retry",
+  "steps": [
+    { "rule": "rules/example-home-500.json" },
+    { "rule": "rules/example-home-200.json" }
+  ],
+  "watch": [ { "name": "profile-seen", "endpoint": { "path": "/profile" } } ]
+}

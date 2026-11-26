@@ -1,0 +1,6 @@
+{
+  "mode": "mock",
+  "generation": 1,
+  "rules": { "rules/example-search-page-2.json": { "enabled": true } },
+  "scripts": { "scripts/example-home-retry.json": { "executionLock": "locks/example-home-retry.lock", "executionTimeoutMs": 120000 } }
+}

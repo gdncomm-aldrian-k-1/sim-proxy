@@ -1,0 +1,5 @@
+{
+  "name": "example-home-200",
+  "endpoint": { "method": "GET", "host": "api.example.com", "path": "/home" },
+  "response": { "kind": "respond", "status": 200, "delay_ms": 300, "body": { "json": { "ok": true } } }
+}
