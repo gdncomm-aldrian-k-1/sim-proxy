@@ -1,0 +1,21 @@
+data/udid/78196ACE-A670-4A1D-90CB-F0EE67555FB6/applied.json
+  s_92e9fb77724d2e::t_7f4f0bd1c335cd 1-11
+data/udid/78196ACE-A670-4A1D-90CB-F0EE67555FB6/manifest.json
+  s_92e9fb77724d2e::t_5cc5386b2ed5c8 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "94704e837cbaac9270e8c12bf7b04d43776e82c6",
+  "prompts": {},
+  "sessions": {
+    "s_92e9fb77724d2e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0f6000ac-cb20-4bd5-8dfb-21adff18aac9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aldrian Kwantawijaya <aldrian.k@gdn-commerce.com>"
+    }
+  }
+}
