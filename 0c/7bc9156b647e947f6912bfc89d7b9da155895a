@@ -1,0 +1,86 @@
+sim_proxy/runs.py
+  s_fe726bddd4f803::t_d64680a931baa0 121-152
+  s_fe726bddd4f803::t_96f80f38d41b8d 1-120
+sim_proxy/addons.py
+  s_fe726bddd4f803::t_2abd9b95421c75 362-367,369-371
+  s_fe726bddd4f803::t_645db44b064e91 1-361,368,372
+data/library/rules/example-search-page-2.json
+  s_fe726bddd4f803::t_3322e60c133c67 1-6
+DESIGN.md
+  s_fe726bddd4f803::t_de0ef375ad92fc 8,351
+  s_fe726bddd4f803::t_3d89d82f5d2982 1,7,9,29-30,88,93-98,109,202,215,256,263
+  s_fe726bddd4f803::t_570ae121b67711 59,230
+  s_fe726bddd4f803::t_7444e09ccedd54 76,110,131-133,137,174-188,355,357
+  s_fe726bddd4f803::t_786c84476039a7 13,122,134,342,348
+  s_fe726bddd4f803::t_124f10f059d4e7 3,18,217-228,234,340,343-346
+  s_fe726bddd4f803::t_31da101aaf99ec 51,81-87,89,107,111,113,126-128,130,136,148-149,189-200,203,205,211-213,231-233,235-236,254,258-262,265-292,294-302,304-313,315,319,321-323,326-331
+  s_fe726bddd4f803::t_9182f2eb6b9604 108,229,325,332,339,341,347
+  s_fe726bddd4f803::t_0753530eb7429b 2,4,10-12,14-17,19-27,31-50,52-58,60-75,77-80,90-92,99-105,112,115-119,121,124-125,129,135,138,140-147,201,207-208,210,237-251,293,349-350,352,354,356,358-361,363-369
+  s_fe726bddd4f803::t_f1ae1e9bb410ad 151-173
+  s_fe726bddd4f803::t_a386789871847d 28,120,139,204,206,264,303,314,316-318,320,324
+  s_fe726bddd4f803::t_75c8d364f5b268 209,333-338,353,362,370
+  s_fe726bddd4f803::t_43cb23ecc845c0 6
+  s_fe726bddd4f803::t_9f8569078ce114 5,106,114,123,150,214,216,252-253,255,257
+.env.example
+  h_7e96cf6878796c 1-2
+tests/test_config_log.py
+  s_fe726bddd4f803::t_645db44b064e91 1-98
+sim_proxy/session.py
+  s_fe726bddd4f803::t_37b28876962b0c 254-256
+  s_fe726bddd4f803::t_96f80f38d41b8d 1-253,271-288
+  s_fe726bddd4f803::t_263de01c39727f 257-270
+.gitignore
+  h_7e96cf6878796c 1-3
+README.md
+  s_fe726bddd4f803::t_180e600ee36f8b 62,76-84
+  s_fe726bddd4f803::t_31da101aaf99ec 51-56
+  s_fe726bddd4f803::t_6c674b4a05df82 1-46,57-60,63-73,85,88
+  s_fe726bddd4f803::t_96565f4a4b23f8 61
+  s_fe726bddd4f803::t_acdd0bb6e293f8 47-50,74-75,86-87
+tests/live/live_check.sh
+  s_fe726bddd4f803::t_96f80f38d41b8d 4-164
+  s_fe726bddd4f803::t_fa4ac2d19d6a36 1-3,165-175
+data/library/rules/example-home-200.json
+  s_fe726bddd4f803::t_3322e60c133c67 1-5
+sim_proxy/identification.py
+  s_fe726bddd4f803::t_43cb23ecc845c0 1
+  s_fe726bddd4f803::t_3ae2447cbd36b4 2-69
+sim_proxy/config_log.py
+  s_fe726bddd4f803::t_96f80f38d41b8d 1-136
+data/udid/AAAAAAAA-0000-0000-0000-000000000001/manifest.json
+  s_fe726bddd4f803::t_3322e60c133c67 1-6
+sim_proxy/commands.py
+  s_fe726bddd4f803::t_1c19560562f684 267-281
+  s_fe726bddd4f803::t_96f80f38d41b8d 1-266
+sim_proxy/log_location.py
+  s_fe726bddd4f803::t_ab83d8b5bdb0eb 8-9
+  s_fe726bddd4f803::t_96f80f38d41b8d 1-7,10-64
+data/library/rules/example-home-500.json
+  s_fe726bddd4f803::t_3322e60c133c67 1-5
+data/library/scripts/example-home-retry.json
+  s_fe726bddd4f803::t_3322e60c133c67 1-8
+pixi.toml
+  s_fe726bddd4f803::t_31da101aaf99ec 1-2
+  h_7e96cf6878796c 3-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "0c7bc9156b647e947f6912bfc89d7b9da155895a",
+  "prompts": {},
+  "humans": {
+    "h_7e96cf6878796c": {
+      "author": "Aldrian Kwantawijaya <aldrian.k@gdn-commerce.com>"
+    }
+  },
+  "sessions": {
+    "s_fe726bddd4f803": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e59194a6-f63b-4b3f-a5f6-c8743da3a70f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aldrian Kwantawijaya <aldrian.k@gdn-commerce.com>"
+    }
+  }
+}
