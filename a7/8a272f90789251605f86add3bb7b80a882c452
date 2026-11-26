@@ -1,0 +1,69 @@
+sim_proxy/addons.py
+  s_fe726bddd4f803::t_645db44b064e91 1-301,314
+  s_fe726bddd4f803::t_2abd9b95421c75 302-313,315-339
+sim_proxy/session.py
+  s_fe726bddd4f803::t_96f80f38d41b8d 1-257
+  s_fe726bddd4f803::t_37b28876962b0c 258-270
+DESIGN.md
+  s_fe726bddd4f803::t_a386789871847d 10,15,46,132,151,174,176
+  s_fe726bddd4f803::t_de0ef375ad92fc 26
+  s_fe726bddd4f803::t_43cb23ecc845c0 5
+  s_fe726bddd4f803::t_786c84476039a7 22,31,136,146
+  s_fe726bddd4f803::t_570ae121b67711 78
+  s_fe726bddd4f803::t_7444e09ccedd54 68,95,124,143-145,149,238,240
+  s_fe726bddd4f803::t_3d89d82f5d2982 1,6,12-13,16,24,27,47-48,107,112-117,172
+  s_fe726bddd4f803::t_124f10f059d4e7 3,36
+  s_fe726bddd4f803::t_31da101aaf99ec 23,70,100-106,108,125,139-141,148,160-170,173,175,178,182-184,205,218
+  s_fe726bddd4f803::t_75c8d364f5b268 180
+  s_fe726bddd4f803::t_0753530eb7429b 2,4,7-9,11,14,17-21,25,28-30,32-35,37-45,49-67,69,71-77,79-94,96-99,109-111,118-123,126-131,133-135,137-138,142,147,150,152-159,171,177,179,181,185-204,206-217,219-237,239,241-253
+sim_proxy/identification.py
+  s_fe726bddd4f803::t_43cb23ecc845c0 1
+  s_fe726bddd4f803::t_3ae2447cbd36b4 2-69
+data/udid/78196ACE-A670-4A1D-90CB-F0EE67555FB6/applied.json
+  s_92e9fb77724d2e::t_7f4f0bd1c335cd 1-11
+tests/live/live_check.sh
+  s_fe726bddd4f803::t_96f80f38d41b8d 4-164
+  s_fe726bddd4f803::t_fa4ac2d19d6a36 1-3,165-173
+README.md
+  s_fe726bddd4f803::t_96565f4a4b23f8 69
+  s_fe726bddd4f803::t_6c674b4a05df82 3-54,62,64-68,71-82,88
+  s_fe726bddd4f803::t_31da101aaf99ec 56-61,63
+  s_fe726bddd4f803::t_180e600ee36f8b 1-2,55,70,83-87,89-105
+sim_proxy/runs.py
+  s_fe726bddd4f803::t_96f80f38d41b8d 1-120
+  s_fe726bddd4f803::t_d64680a931baa0 121-152
+data/udid/78196ACE-A670-4A1D-90CB-F0EE67555FB6/manifest.json
+  s_92e9fb77724d2e::t_5cc5386b2ed5c8 1-10
+sim_proxy/commands.py
+  s_fe726bddd4f803::t_96f80f38d41b8d 1-261
+  s_fe726bddd4f803::t_1c19560562f684 262-276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "a78a272f90789251605f86add3bb7b80a882c452",
+  "prompts": {},
+  "humans": {
+    "h_7e96cf6878796c": {
+      "author": "Aldrian Kwantawijaya <aldrian.k@gdn-commerce.com>"
+    }
+  },
+  "sessions": {
+    "s_92e9fb77724d2e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0f6000ac-cb20-4bd5-8dfb-21adff18aac9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aldrian Kwantawijaya <aldrian.k@gdn-commerce.com>"
+    },
+    "s_fe726bddd4f803": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e59194a6-f63b-4b3f-a5f6-c8743da3a70f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Aldrian Kwantawijaya <aldrian.k@gdn-commerce.com>"
+    }
+  }
+}
